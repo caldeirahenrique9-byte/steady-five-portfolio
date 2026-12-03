@@ -1,6 +1,6 @@
 # Inverse-Volatility Multi-Asset Portfolio (Streamlit app)
 
-Companion app to the 2270 Financial Modeling (Nova SBE) investor prospectus of group **[GROUP NAME]**.
+Companion app to the 2270 Financial Modeling (Nova SBE) investor prospectus of group **Group A**.
 
 The app backtests a portfolio of five ETFs (SPY, EFA, IEF, GLD, VNQ) weighted by the inverse of each
 asset's trailing volatility. It compares the portfolio with a 60/40 SPY/AGG benchmark, with an equal-weight
@@ -23,7 +23,7 @@ has five tabs:
 `strategy.py` holds every calculation. The notebook submitted with the prospectus contains an identical
 copy of it, so the app's default settings reproduce the prospectus numbers.
 
-- Deployed app: [STREAMLIT APP URL]
+- Deployed app: https://steady-five.streamlit.app
 - Data: Yahoo Finance through the `yfinance` API, adjusted close prices, monthly, prices from 2004-12-01
   to 2026-10-31 (portfolio returns Jan 2006 to Oct 2026). Risk-free rate: 13-week T-bill (`^IRX`).
 - Fallback: Yahoo Finance sometimes blocks requests from cloud servers. If the download fails, the app
